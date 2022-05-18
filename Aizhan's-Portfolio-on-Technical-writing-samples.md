@@ -7,4 +7,4 @@
 | Reference | Use it to provide additional information, such as a table with reference values, or
 additional information |
 
-[aizhanismailova2@gmail.com](mailto: aizhanismailova2@gmail.com)
+[aizhanismailova2@gmail.com](mailto:aizhanismailova2@gmail.com)
