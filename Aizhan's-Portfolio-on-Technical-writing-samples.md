@@ -1,3 +1,7 @@
+# Table of Contents
+1. [My Topic Title](#Title-of-my-document)
+2. [My topic subtitle](#Subtitle)
+
 # Title of my document
 ## Subtitle
 | Information type | Description |
