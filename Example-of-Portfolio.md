@@ -13,7 +13,20 @@ Before beginning, make sure the Word application is set up on your computer.
 1. Open Word.
 2. Create a New Blank Document.
 3. In the Toolbar, click on References.
-![Screenshot_1](https://user-images.githubusercontent.com/105790858/169531941-06dfbb1b-b8dc-45b5-9e75-97495dff98f6.jpg | width=100)
+<img src="https://user-images.githubusercontent.com/105790858/169531941-06dfbb1b-b8dc-45b5-9e75-97495dff98f6.jpg" width="600" >
+
+4. Under _Citations & Bibliography_, check that Style is set to **MLA** by using the dropdown button.
+
+![Screenshot_2](https://user-images.githubusercontent.com/105790858/169532986-538e4a5b-c92b-4410-abea-ae2b7290e3fa.jpg)
+
+5. Click on **Manage Sources**. A Source Manager window will pop up.
+
+![Screenshot_3](https://user-images.githubusercontent.com/105790858/169533081-53bc82bc-179e-4133-9881-9db40ee697a0.jpg)
+
+6. Click **New**.
+7. Select ****Type of Source** from the dropdown menu.
+![Screenshot_4](https://user-images.githubusercontent.com/105790858/169533284-03a2941e-0c1f-4baa-b778-fcddc81309f1.jpg)
+
 
 
 
