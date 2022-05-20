@@ -27,6 +27,20 @@ Before beginning, make sure the Word application is set up on your computer.
 7. Select ****Type of Source** from the dropdown menu.
 <img src="https://user-images.githubusercontent.com/105790858/169533284-03a2941e-0c1f-4baa-b778-fcddc81309f1.jpg" width="600" >
 
+8. Fill in the source's information that is provided on the source document in the _Bibliography Fields for MLA_.
+
+![Screenshot_5](https://user-images.githubusercontent.com/105790858/169534387-c8bde44b-c351-4eec-aa35-6ed4bad2dc45.jpg)
+
+9. Click **OK** when you are done.
+10. The created citation will automatically be placed under the _Current List_.
+11. To create more citations, repeat steps 1-9. Once you are done, click **Close**.
+
+# How to insert a Works Cited using the integrated plugin in Word.
+1. Under the References tab in the toolbar, in _Citations & Bibliography_, click on **Bibliography**.
+2. In the dropdown menu, select **Works Cited**.
+3. To update the list, click on the formatted _Works Cited_. Click on Update **Citations and Bibliography**.
+
+
 
 
 
