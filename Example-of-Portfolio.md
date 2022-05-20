@@ -17,15 +17,15 @@ Before beginning, make sure the Word application is set up on your computer.
 
 4. Under _Citations & Bibliography_, check that Style is set to **MLA** by using the dropdown button.
 
-![Screenshot_2](https://user-images.githubusercontent.com/105790858/169532986-538e4a5b-c92b-4410-abea-ae2b7290e3fa.jpg)
+<img src="https://user-images.githubusercontent.com/105790858/169532986-538e4a5b-c92b-4410-abea-ae2b7290e3fa.jpg" width="300" >
 
 5. Click on **Manage Sources**. A Source Manager window will pop up.
 
-![Screenshot_3](https://user-images.githubusercontent.com/105790858/169533081-53bc82bc-179e-4133-9881-9db40ee697a0.jpg)
+<img src="https://user-images.githubusercontent.com/105790858/169533081-53bc82bc-179e-4133-9881-9db40ee697a0.jpg" width="600" >
 
 6. Click **New**.
 7. Select ****Type of Source** from the dropdown menu.
-![Screenshot_4](https://user-images.githubusercontent.com/105790858/169533284-03a2941e-0c1f-4baa-b778-fcddc81309f1.jpg)
+<img src="https://user-images.githubusercontent.com/105790858/169533284-03a2941e-0c1f-4baa-b778-fcddc81309f1.jpg" width="600" >
 
 
 
