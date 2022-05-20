@@ -29,7 +29,7 @@ Before beginning, make sure the Word application is set up on your computer.
 
 8. Fill in the source's information that is provided on the source document in the _Bibliography Fields for MLA_.
 
-![Screenshot_5](https://user-images.githubusercontent.com/105790858/169534387-c8bde44b-c351-4eec-aa35-6ed4bad2dc45.jpg)
+<img src="https://user-images.githubusercontent.com/105790858/169534387-c8bde44b-c351-4eec-aa35-6ed4bad2dc45.jpg" width="600" >
 
 9. Click **OK** when you are done.
 10. The created citation will automatically be placed under the _Current List_.
@@ -39,6 +39,18 @@ Before beginning, make sure the Word application is set up on your computer.
 1. Under the References tab in the toolbar, in _Citations & Bibliography_, click on **Bibliography**.
 2. In the dropdown menu, select **Works Cited**.
 3. To update the list, click on the formatted _Works Cited_. Click on Update **Citations and Bibliography**.
+
+![Screenshot_6](https://user-images.githubusercontent.com/105790858/169535543-cb7972e4-90d6-406b-9963-f331ccec1e54.jpg)
+
+
+# Results:
+You have now completed the Works Cited page for the MLA research paper.
+
+# Reference:
+## Components of a website article entry
+<img src="https://user-images.githubusercontent.com/105790858/169535179-770dce10-8df5-474a-b9e6-c73aed8e8954.png" width="600" >
+
+
 
 
 
