@@ -13,7 +13,7 @@ Before beginning, make sure the Word application is set up on your computer.
 1. Open Word.
 2. Create a New Blank Document.
 3. In the Toolbar, click on References.
-![Screenshot_1](https://user-images.githubusercontent.com/105790858/169531941-06dfbb1b-b8dc-45b5-9e75-97495dff98f6.jpg)
+![Screenshot_1](https://user-images.githubusercontent.com/105790858/169531941-06dfbb1b-b8dc-45b5-9e75-97495dff98f6.jpg | width=100)
 
 
 
